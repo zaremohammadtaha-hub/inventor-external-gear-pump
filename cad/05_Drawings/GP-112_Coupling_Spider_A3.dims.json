@@ -1,0 +1,31 @@
+{
+  "job": "GP-112_Coupling_Spider_A3",
+  "sheet": "Coupling Spider",
+  "started": "2026-12-21T00:22:29",
+  "dims": [
+    {
+      "tag": "Spider_OD32",
+      "kind": "dia",
+      "expect": 32.0,
+      "model_mm": 32.0,
+      "raw": "n32",
+      "display": "Ø32 h11",
+      "override": "Ø32 h11",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "Spider_Bore_20",
+      "kind": "dia",
+      "expect": 20.0,
+      "model_mm": 20.0,
+      "raw": "n20",
+      "display": "Ø20 H11",
+      "override": "Ø20 H11",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 2,
+  "all_ok": true
+}

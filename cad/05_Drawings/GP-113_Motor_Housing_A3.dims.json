@@ -1,0 +1,20 @@
+{
+  "job": "GP-113_Motor_Housing_A3",
+  "sheet": "Motor Housing",
+  "started": "2026-12-20T13:43:39",
+  "dims": [
+    {
+      "tag": "Motor_Flange_D110",
+      "kind": "dia",
+      "expect": 110.0,
+      "model_mm": 110.0,
+      "raw": "n110",
+      "display": "Ø110",
+      "override": "Ø110",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 1,
+  "all_ok": true
+}

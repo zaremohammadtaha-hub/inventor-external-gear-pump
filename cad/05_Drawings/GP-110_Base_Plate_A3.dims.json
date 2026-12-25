@@ -1,0 +1,31 @@
+{
+  "job": "GP-110_Base_Plate_A3",
+  "sheet": "Base Plate",
+  "started": "2026-12-21T00:22:42",
+  "dims": [
+    {
+      "tag": "Base_Length_390",
+      "kind": "lin",
+      "expect": 390.0,
+      "model_mm": 390.0,
+      "raw": "390",
+      "display": "390",
+      "override": null,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "Base_Width_210",
+      "kind": "lin",
+      "expect": 210.0,
+      "model_mm": 210.0,
+      "raw": "210",
+      "display": "210",
+      "override": null,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 2,
+  "all_ok": true
+}

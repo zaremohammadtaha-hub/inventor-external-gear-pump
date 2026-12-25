@@ -1,0 +1,31 @@
+{
+  "job": "GP-114_Motor_Shaft_A3",
+  "sheet": "Motor Shaft",
+  "started": "2026-12-20T13:43:08",
+  "dims": [
+    {
+      "tag": "MotorShaft_Dia14g6",
+      "kind": "dia",
+      "expect": 14.0,
+      "model_mm": 14.0,
+      "raw": "n14",
+      "display": "Ø14 g6",
+      "override": "Ø14 g6",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "MotorShaft_Length_125",
+      "kind": "lin",
+      "expect": 125.0,
+      "model_mm": 125.0,
+      "raw": "125",
+      "display": "125",
+      "override": null,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 2,
+  "all_ok": true
+}

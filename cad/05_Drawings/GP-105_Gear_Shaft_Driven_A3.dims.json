@@ -1,0 +1,20 @@
+{
+  "job": "GP-105_Gear_Shaft_Driven_A3",
+  "sheet": "Driven Gear Shaft",
+  "started": "2026-12-20T13:42:39",
+  "dims": [
+    {
+      "tag": "Driven_Overall_45_2",
+      "kind": "lin",
+      "expect": 45.2,
+      "model_mm": 45.2,
+      "raw": "45",
+      "display": "45.2",
+      "override": null,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 1,
+  "all_ok": true
+}

@@ -1,0 +1,233 @@
+{
+  "items": [
+    {
+      "one": "Bolt_Cover_M6x55_06",
+      "two": "Nut_Cover_M6_06",
+      "vol_mm3": 45.482,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Cover_M6x55_05",
+      "two": "Nut_Cover_M6_05",
+      "vol_mm3": 45.482,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Cover_M6x55_04",
+      "two": "Nut_Cover_M6_04",
+      "vol_mm3": 45.482,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Cover_M6x55_03",
+      "two": "Nut_Cover_M6_03",
+      "vol_mm3": 45.482,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Cover_M6x55_02",
+      "two": "Nut_Cover_M6_02",
+      "vol_mm3": 45.482,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Cover_M6x55_01",
+      "two": "Nut_Cover_M6_01",
+      "vol_mm3": 45.482,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Gear_Shaft_Drive",
+      "two": "Gear_Shaft_Driven",
+      "vol_mm3": 17.073,
+      "class": "gear_mesh"
+    },
+    {
+      "one": "Cover_Front",
+      "two": "O_Ring_Front",
+      "vol_mm3": 83.456,
+      "class": "oring_squeeze"
+    },
+    {
+      "one": "Cover_Rear",
+      "two": "O_Ring_Rear",
+      "vol_mm3": 83.456,
+      "class": "oring_squeeze"
+    },
+    {
+      "one": "Pump_Body",
+      "two": "O_Ring_Front",
+      "vol_mm3": 83.456,
+      "class": "oring_squeeze"
+    },
+    {
+      "one": "Pump_Body",
+      "two": "O_Ring_Rear",
+      "vol_mm3": 83.456,
+      "class": "oring_squeeze"
+    },
+    {
+      "one": "Bolt_Guard_M5x25_08",
+      "two": "Nut_Guard_M5x25_08",
+      "vol_mm3": 27.695,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Washer_Top_Guard_M5x25_08",
+      "two": "Guard_SheetMetal",
+      "vol_mm3": 2.612,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Guard_M5x25_07",
+      "two": "Nut_Guard_M5x25_07",
+      "vol_mm3": 27.695,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Washer_Top_Guard_M5x25_07",
+      "two": "Guard_SheetMetal",
+      "vol_mm3": 2.612,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Guard_M5x25_06",
+      "two": "Nut_Guard_M5x25_06",
+      "vol_mm3": 27.695,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Washer_Top_Guard_M5x25_06",
+      "two": "Guard_SheetMetal",
+      "vol_mm3": 2.612,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Guard_M5x25_05",
+      "two": "Nut_Guard_M5x25_05",
+      "vol_mm3": 27.695,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Washer_Top_Guard_M5x25_05",
+      "two": "Guard_SheetMetal",
+      "vol_mm3": 2.612,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Guard_M5x25_04",
+      "two": "Nut_Guard_M5x25_04",
+      "vol_mm3": 27.695,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Washer_Top_Guard_M5x25_04",
+      "two": "Guard_SheetMetal",
+      "vol_mm3": 2.612,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Guard_M5x25_03",
+      "two": "Nut_Guard_M5x25_03",
+      "vol_mm3": 27.695,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Washer_Top_Guard_M5x25_03",
+      "two": "Guard_SheetMetal",
+      "vol_mm3": 2.612,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Guard_M5x25_02",
+      "two": "Nut_Guard_M5x25_02",
+      "vol_mm3": 27.695,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Washer_Top_Guard_M5x25_02",
+      "two": "Guard_SheetMetal",
+      "vol_mm3": 2.612,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Guard_M5x25_01",
+      "two": "Nut_Guard_M5x25_01",
+      "vol_mm3": 27.695,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Washer_Top_Guard_M5x25_01",
+      "two": "Guard_SheetMetal",
+      "vol_mm3": 2.612,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Motor_M8x45_04",
+      "two": "Motor_Housing",
+      "vol_mm3": 0.37,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Motor_M8x45_04",
+      "two": "Nut_Motor_M8x45_04",
+      "vol_mm3": 99.945,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Motor_M8x45_03",
+      "two": "Motor_Housing",
+      "vol_mm3": 0.37,
+      "class": "other"
+    },
+    {
+      "one": "Bolt_Motor_M8x45_03",
+      "two": "Nut_Motor_M8x45_03",
+      "vol_mm3": 99.945,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Motor_M8x45_02",
+      "two": "Nut_Motor_M8x45_02",
+      "vol_mm3": 99.945,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Motor_M8x45_01",
+      "two": "Nut_Motor_M8x45_01",
+      "vol_mm3": 99.945,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Pump_M8x30_04",
+      "two": "Nut_Pump_M8x30_04",
+      "vol_mm3": 99.945,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Pump_M8x30_03",
+      "two": "Nut_Pump_M8x30_03",
+      "vol_mm3": 99.945,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Pump_M8x30_02",
+      "two": "Nut_Pump_M8x30_02",
+      "vol_mm3": 99.945,
+      "class": "threaded_fastener"
+    },
+    {
+      "one": "Bolt_Pump_M8x30_01",
+      "two": "Nut_Pump_M8x30_01",
+      "vol_mm3": 99.945,
+      "class": "threaded_fastener"
+    }
+  ],
+  "summary": {
+    "threaded_fastener": 22,
+    "gear_mesh": 1,
+    "oring_squeeze": 4,
+    "other": 10
+  },
+  "note": "Gear mesh (17.073 mm3) intentional (DA zero-backlash pair); threaded engagement intentional; O-ring squeeze 4 x 83.456 mm3 intentional (groove 2.1 mm, CS 2.65, squeeze 20.8%); other=guard top washer contact at bend (8 x 2.612) + rear motor bolt/fin contact (2 x 0.370), contact-tolerance artifacts."
+}

@@ -1,0 +1,247 @@
+{
+  "assembly_mass_kg": 14.905423,
+  "assembly_volume_cm3": 2742.996,
+  "center_of_mass_cm": [
+    -13.516,
+    4.027,
+    -0.503
+  ],
+  "sum_of_rows_kg": 14.905422,
+  "unique_parts": 26,
+  "rows": [
+    {
+      "name": "Base_Plate",
+      "qty": 1,
+      "unit_mass_kg": 6.110815,
+      "total_mass_kg": 6.110815,
+      "material": "Steel, High Strength, Low Alloy",
+      "partno": "GP-110",
+      "description": "Base Plate 390x210x10 - S355 slotted mounting plate"
+    },
+    {
+      "name": "Bolt_M5x25",
+      "qty": 8,
+      "unit_mass_kg": 0.005219,
+      "total_mass_kg": 0.041752,
+      "material": "Stainless Steel, 440C",
+      "partno": "ISO 4017 - M5 x 25",
+      "description": "Hexagon head screws"
+    },
+    {
+      "name": "Bolt_M6x55",
+      "qty": 6,
+      "unit_mass_kg": 0.014607,
+      "total_mass_kg": 0.087642,
+      "material": "Stainless Steel, 440C",
+      "partno": "ISO 4017 - M6 x 55",
+      "description": "Hexagon head screws"
+    },
+    {
+      "name": "Bolt_M8x30",
+      "qty": 4,
+      "unit_mass_kg": 0.01744,
+      "total_mass_kg": 0.069759,
+      "material": "Stainless Steel, 440C",
+      "partno": "ISO 4017 - M8 x 30",
+      "description": "Hexagon head screws"
+    },
+    {
+      "name": "Bolt_M8x45",
+      "qty": 4,
+      "unit_mass_kg": 0.023283,
+      "total_mass_kg": 0.093133,
+      "material": "Stainless Steel, 440C",
+      "partno": "ISO 4017 - M8 x 45",
+      "description": "Hexagon head screws"
+    },
+    {
+      "name": "Bushing_Bronze",
+      "qty": 4,
+      "unit_mass_kg": 0.008694,
+      "total_mass_kg": 0.034777,
+      "material": "Bronze, Cast",
+      "partno": "GP-106",
+      "description": "Bushing Bronze CuSn8 - OD18p6 / ID14H7 x 10"
+    },
+    {
+      "name": "Coupling_Half",
+      "qty": 2,
+      "unit_mass_kg": 0.092125,
+      "total_mass_kg": 0.184249,
+      "material": "Steel, Carbon",
+      "partno": "GP-111",
+      "description": "Jaw Coupling Half D32 x 24 - bore D14 H7, keyway 5x2.3 - C45"
+    },
+    {
+      "name": "Coupling_Spider",
+      "qty": 1,
+      "unit_mass_kg": 0.003085,
+      "total_mass_kg": 0.003085,
+      "material": "Rubber",
+      "partno": "GP-112",
+      "description": "Coupling Spider - NBR 80 Shore A - D32 x 8"
+    },
+    {
+      "name": "Cover_Front",
+      "qty": 1,
+      "unit_mass_kg": 0.886204,
+      "total_mass_kg": 0.886204,
+      "material": "Iron, Gray",
+      "partno": "GP-102",
+      "description": "Front Cover - O-ring groove + shaft seal boss - EN-GJL-250"
+    },
+    {
+      "name": "Cover_Rear",
+      "qty": 1,
+      "unit_mass_kg": 0.873468,
+      "total_mass_kg": 0.873468,
+      "material": "Iron, Gray",
+      "partno": "GP-103",
+      "description": "Rear Cover - O-ring groove - EN-GJL-250"
+    },
+    {
+      "name": "Dowel_Pin_5x44",
+      "qty": 2,
+      "unit_mass_kg": 0.00665,
+      "total_mass_kg": 0.0133,
+      "material": "Steel, Alloy",
+      "partno": "GP-108",
+      "description": "Dowel Pin D5 H7 x 44 - hardened steel"
+    },
+    {
+      "name": "Gear_Shaft_Drive",
+      "qty": 1,
+      "unit_mass_kg": 0.246398,
+      "total_mass_kg": 0.246398,
+      "material": "Steel, Alloy",
+      "partno": "GP-104",
+      "description": "Drive Gear-Shaft - m2.5 z14 20deg b25 - 42CrMo4 (DA Spur Gear)"
+    },
+    {
+      "name": "Gear_Shaft_Driven",
+      "qty": 1,
+      "unit_mass_kg": 0.208811,
+      "total_mass_kg": 0.208811,
+      "material": "Steel, Alloy",
+      "partno": "GP-105",
+      "description": "Driven Gear-Shaft - m2.5 z14 20deg b25 - 42CrMo4 (DA Spur Gear)"
+    },
+    {
+      "name": "Guard_SheetMetal",
+      "qty": 1,
+      "unit_mass_kg": 0.55041,
+      "total_mass_kg": 0.55041,
+      "material": "Steel, Mild",
+      "partno": "GP-120",
+      "description": "Coupling Guard - Sheet Metal U 150x100x80, t=2, R=2, custom style GP_Guard_2mm_R2"
+    },
+    {
+      "name": "Key_5x5x25",
+      "qty": 2,
+      "unit_mass_kg": 0.004871,
+      "total_mass_kg": 0.009742,
+      "material": "Steel, Carbon",
+      "partno": "GP-109",
+      "description": "Parallel Key 5x5x25 DIN 6885-A - C45 steel"
+    },
+    {
+      "name": "Motor_Housing",
+      "qty": 1,
+      "unit_mass_kg": 3.247413,
+      "total_mass_kg": 3.247413,
+      "material": "Aluminum 6061",
+      "partno": "GP-113",
+      "description": "Simplified Electric Motor Housing 96x136 - Al 6061-T6, fins, terminal box, feet"
+    },
+    {
+      "name": "Motor_Shaft",
+      "qty": 1,
+      "unit_mass_kg": 0.145991,
+      "total_mass_kg": 0.145991,
+      "material": "Steel, Alloy",
+      "partno": "GP-114",
+      "description": "Motor Shaft D14 g6 x 125 with keyway 5x25 - 42CrMo4"
+    },
+    {
+      "name": "Nut_M5",
+      "qty": 8,
+      "unit_mass_kg": 0.001452,
+      "total_mass_kg": 0.011615,
+      "material": "Stainless Steel, 440C",
+      "partno": "ISO 4032 - M5",
+      "description": "Hexagon nuts, style 1 - Product grades A and B"
+    },
+    {
+      "name": "Nut_M6",
+      "qty": 6,
+      "unit_mass_kg": 0.002606,
+      "total_mass_kg": 0.015634,
+      "material": "Stainless Steel, 440C",
+      "partno": "ISO 4032 - M6",
+      "description": "Hexagon nuts, style 1 - Product grades A and B"
+    },
+    {
+      "name": "Nut_M8",
+      "qty": 8,
+      "unit_mass_kg": 0.00563,
+      "total_mass_kg": 0.04504,
+      "material": "Stainless Steel, 440C",
+      "partno": "ISO 4032 - M8",
+      "description": "Hexagon nuts, style 1 - Product grades A and B"
+    },
+    {
+      "name": "O_Ring",
+      "qty": 2,
+      "unit_mass_kg": 0.001412,
+      "total_mass_kg": 0.002825,
+      "material": "Rubber",
+      "partno": "ISO 3601-1 - B 0850 G",
+      "description": "Fluid power systems - O-ring"
+    },
+    {
+      "name": "Pump_Body",
+      "qty": 1,
+      "unit_mass_kg": 1.971947,
+      "total_mass_kg": 1.971947,
+      "material": "Iron, Gray",
+      "partno": "GP-101",
+      "description": "Pump Body - Gray Cast Iron EN-GJL-250"
+    },
+    {
+      "name": "Shaft_Seal",
+      "qty": 1,
+      "unit_mass_kg": 0.001925,
+      "total_mass_kg": 0.001925,
+      "material": "Rubber",
+      "partno": "GP-107",
+      "description": "Rotary Shaft Seal 14x24x7 - NBR 70"
+    },
+    {
+      "name": "Washer_M5",
+      "qty": 16,
+      "unit_mass_kg": 0.000452,
+      "total_mass_kg": 0.007229,
+      "material": "Stainless Steel",
+      "partno": "ISO 7089 - 5",
+      "description": "Plain washers - Normal series - Product grade A"
+    },
+    {
+      "name": "Washer_M6",
+      "qty": 12,
+      "unit_mass_kg": 0.001036,
+      "total_mass_kg": 0.01243,
+      "material": "Stainless Steel",
+      "partno": "ISO 7089 - 6",
+      "description": "Plain washers - Normal series - Product grade A"
+    },
+    {
+      "name": "Washer_M8",
+      "qty": 16,
+      "unit_mass_kg": 0.001864,
+      "total_mass_kg": 0.029828,
+      "material": "Stainless Steel",
+      "partno": "ISO 7089 - 8",
+      "description": "Plain washers - Normal series - Product grade A"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "job": "GP-104_Gear_Shaft_Drive_A3",
+  "sheet": "Gear Shaft Drive",
+  "started": "2026-12-20T13:57:08",
+  "dims": [
+    {
+      "tag": "Overall_Length_79_1",
+      "kind": "lin",
+      "expect": 79.1,
+      "model_mm": 79.1,
+      "raw": "79",
+      "display": "79.1",
+      "override": null,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 1,
+  "all_ok": true
+}

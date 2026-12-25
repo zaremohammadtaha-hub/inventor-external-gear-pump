@@ -1,0 +1,31 @@
+{
+  "job": "O_Ring_ISO3601_B0850G_A3",
+  "sheet": "O-Ring Content Center",
+  "started": "2026-12-21T00:23:12",
+  "dims": [
+    {
+      "tag": "ORing_OD_90_3",
+      "kind": "dia",
+      "expect": 90.3,
+      "model_mm": 90.3,
+      "raw": "n90",
+      "display": "Ø90.3 (OD)",
+      "override": "Ø90.3 (OD)",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "ORing_ID_85_0",
+      "kind": "dia",
+      "expect": 85.0,
+      "model_mm": 85.0,
+      "raw": "n85",
+      "display": "Ø85.0 (ID)",
+      "override": "Ø85.0 (ID)",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 2,
+  "all_ok": true
+}

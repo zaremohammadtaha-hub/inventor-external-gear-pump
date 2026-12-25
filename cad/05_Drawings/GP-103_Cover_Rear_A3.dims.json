@@ -1,0 +1,64 @@
+{
+  "job": "GP-103_Cover_Rear_A3",
+  "sheet": "Cover_Rear",
+  "started": "2026-12-21T00:21:32",
+  "dims": [
+    {
+      "tag": "Cover_W124",
+      "kind": "lin",
+      "expect": 124.0,
+      "model_mm": 124.0,
+      "raw": "124",
+      "display": "124",
+      "override": null,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "Cover_H108",
+      "kind": "lin",
+      "expect": 108.0,
+      "model_mm": 108.0,
+      "raw": "108",
+      "display": "108",
+      "override": null,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "Cover_Bore_18H7",
+      "kind": "dia",
+      "expect": 18.0,
+      "model_mm": 18.0,
+      "raw": "n18",
+      "display": "Ø18 H7",
+      "override": "Ø18 H7",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "Cover_Bolt_D6_6",
+      "kind": "dia",
+      "expect": 6.6,
+      "model_mm": 6.6,
+      "raw": "n7",
+      "display": "Ø6.6",
+      "override": null,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "Cover_Bore_18H7_Drive",
+      "kind": "dia",
+      "expect": 18.0,
+      "model_mm": 18.0,
+      "raw": "n18",
+      "display": "Ø18 H7",
+      "override": "Ø18 H7",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 5,
+  "all_ok": true
+}

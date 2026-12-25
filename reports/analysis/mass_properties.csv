@@ -1,0 +1,27 @@
+﻿name,qty,unit_mass_kg,total_mass_kg,material,partno,description
+Base_Plate,1,6.110815,6.110815,"Steel, High Strength, Low Alloy",GP-110,Base Plate 390x210x10 - S355 slotted mounting plate
+Bolt_M5x25,8,0.005219,0.041752,"Stainless Steel, 440C",ISO 4017 - M5 x 25,Hexagon head screws
+Bolt_M6x55,6,0.014607,0.087642,"Stainless Steel, 440C",ISO 4017 - M6 x 55,Hexagon head screws
+Bolt_M8x30,4,0.01744,0.069759,"Stainless Steel, 440C",ISO 4017 - M8 x 30,Hexagon head screws
+Bolt_M8x45,4,0.023283,0.093133,"Stainless Steel, 440C",ISO 4017 - M8 x 45,Hexagon head screws
+Bushing_Bronze,4,0.008694,0.034777,"Bronze, Cast",GP-106,Bushing Bronze CuSn8 - OD18p6 / ID14H7 x 10
+Coupling_Half,2,0.092125,0.184249,"Steel, Carbon",GP-111,"Jaw Coupling Half D32 x 24 - bore D14 H7, keyway 5x2.3 - C45"
+Coupling_Spider,1,0.003085,0.003085,Rubber,GP-112,Coupling Spider - NBR 80 Shore A - D32 x 8
+Cover_Front,1,0.886204,0.886204,"Iron, Gray",GP-102,Front Cover - O-ring groove + shaft seal boss - EN-GJL-250
+Cover_Rear,1,0.873468,0.873468,"Iron, Gray",GP-103,Rear Cover - O-ring groove - EN-GJL-250
+Dowel_Pin_5x44,2,0.00665,0.0133,"Steel, Alloy",GP-108,Dowel Pin D5 H7 x 44 - hardened steel
+Gear_Shaft_Drive,1,0.246398,0.246398,"Steel, Alloy",GP-104,Drive Gear-Shaft - m2.5 z14 20deg b25 - 42CrMo4 (DA Spur Gear)
+Gear_Shaft_Driven,1,0.208811,0.208811,"Steel, Alloy",GP-105,Driven Gear-Shaft - m2.5 z14 20deg b25 - 42CrMo4 (DA Spur Gear)
+Guard_SheetMetal,1,0.55041,0.55041,"Steel, Mild",GP-120,"Coupling Guard - Sheet Metal U 150x100x80, t=2, R=2, custom style GP_Guard_2mm_R2"
+Key_5x5x25,2,0.004871,0.009742,"Steel, Carbon",GP-109,Parallel Key 5x5x25 DIN 6885-A - C45 steel
+Motor_Housing,1,3.247413,3.247413,Aluminum 6061,GP-113,"Simplified Electric Motor Housing 96x136 - Al 6061-T6, fins, terminal box, feet"
+Motor_Shaft,1,0.145991,0.145991,"Steel, Alloy",GP-114,Motor Shaft D14 g6 x 125 with keyway 5x25 - 42CrMo4
+Nut_M5,8,0.001452,0.011615,"Stainless Steel, 440C",ISO 4032 - M5,"Hexagon nuts, style 1 - Product grades A and B"
+Nut_M6,6,0.002606,0.015634,"Stainless Steel, 440C",ISO 4032 - M6,"Hexagon nuts, style 1 - Product grades A and B"
+Nut_M8,8,0.00563,0.04504,"Stainless Steel, 440C",ISO 4032 - M8,"Hexagon nuts, style 1 - Product grades A and B"
+O_Ring,2,0.001412,0.002825,Rubber,ISO 3601-1 - B 0850 G,Fluid power systems - O-ring
+Pump_Body,1,1.971947,1.971947,"Iron, Gray",GP-101,Pump Body - Gray Cast Iron EN-GJL-250
+Shaft_Seal,1,0.001925,0.001925,Rubber,GP-107,Rotary Shaft Seal 14x24x7 - NBR 70
+Washer_M5,16,0.000452,0.007229,Stainless Steel,ISO 7089 - 5,Plain washers - Normal series - Product grade A
+Washer_M6,12,0.001036,0.01243,Stainless Steel,ISO 7089 - 6,Plain washers - Normal series - Product grade A
+Washer_M8,16,0.001864,0.029828,Stainless Steel,ISO 7089 - 8,Plain washers - Normal series - Product grade A

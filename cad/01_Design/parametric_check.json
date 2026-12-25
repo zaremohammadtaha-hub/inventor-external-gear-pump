@@ -1,0 +1,94 @@
+{
+  "test": "Gear_Module 2.5->3.0 mm, Face_Width 25->30 mm",
+  "baseline_mm": {
+    "Pitch_Dia": 35.0,
+    "Tip_Dia": 40.0,
+    "Root_Dia": 28.75,
+    "Base_Dia": 32.8892,
+    "Center_Distance": 35.0,
+    "Bore_Dia": 40.4,
+    "Body_Thickness": 25.2,
+    "ORing_Groove_Mean_Dia": 88.0,
+    "Cover_Envelope_W": 124.0,
+    "Cover_Envelope_H": 108.0,
+    "Cover_Bolt_Required_Length": 53.6
+  },
+  "changed_mm": {
+    "Pitch_Dia": 42.0,
+    "Tip_Dia": 48.0,
+    "Root_Dia": 34.5,
+    "Base_Dia": 39.4671,
+    "Center_Distance": 42.0,
+    "Bore_Dia": 48.4,
+    "Body_Thickness": 30.2,
+    "ORing_Groove_Mean_Dia": 103.0,
+    "Cover_Envelope_W": 139.0,
+    "Cover_Envelope_H": 123.0,
+    "Cover_Bolt_Required_Length": 58.6
+  },
+  "checks_vs_python": {
+    "Pitch_Dia": {
+      "inventor_mm": 42.0,
+      "python_ref_mm": 42.0,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "Tip_Dia": {
+      "inventor_mm": 48.0,
+      "python_ref_mm": 48.0,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "Root_Dia": {
+      "inventor_mm": 34.5,
+      "python_ref_mm": 34.5,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "Base_Dia": {
+      "inventor_mm": 39.4671,
+      "python_ref_mm": 39.4671,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "Center_Distance": {
+      "inventor_mm": 42.0,
+      "python_ref_mm": 42.0,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "Bore_Dia": {
+      "inventor_mm": 48.4,
+      "python_ref_mm": 48.4,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "Body_Thickness": {
+      "inventor_mm": 30.2,
+      "python_ref_mm": 30.2,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "ORing_Groove_Mean_Dia": {
+      "inventor_mm": 103.0,
+      "python_ref_mm": 103.0,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "Cover_Envelope_W": {
+      "inventor_mm": 139.0,
+      "python_ref_mm": 139.0,
+      "diff_mm": 0.0,
+      "ok": true
+    },
+    "Cover_Envelope_H": {
+      "inventor_mm": 123.0,
+      "python_ref_mm": 123.0,
+      "diff_mm": 0.0,
+      "ok": true
+    }
+  },
+  "all_ok": true,
+  "restored_ok": true,
+  "note": "Master parameter formulas verified live; part geometry is regenerated deterministically from the same formulas via scripts (parts are stand-alone; external derived-parameter links intentionally removed after Resolve-Link issues)."
+}

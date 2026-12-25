@@ -1,0 +1,31 @@
+{
+  "job": "GP-120_Guard_FlatPattern_A3",
+  "sheet": "Coupling Guard",
+  "started": "2026-12-20T13:57:33",
+  "dims": [
+    {
+      "tag": "Flat_Length_250_1",
+      "kind": "lin",
+      "expect": 250.1,
+      "model_mm": 250.0956,
+      "raw": "250",
+      "display": "250.1",
+      "override": null,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "tag": "Flat_Width_150",
+      "kind": "lin",
+      "expect": 150.0,
+      "model_mm": 150.0,
+      "raw": "150",
+      "display": "150",
+      "override": null,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "count": 2,
+  "all_ok": true
+}

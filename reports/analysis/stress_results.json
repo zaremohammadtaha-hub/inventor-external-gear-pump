@@ -1,0 +1,208 @@
+{
+  "material": {
+    "name": "EN-GJL-250 gray cast iron",
+    "E_MPa": 100000.0,
+    "nu": 0.26,
+    "Rm_MPa": 250.0,
+    "rho_kg_m3": 7150.0
+  },
+  "load": {
+    "pressure_MPa": 1.0,
+    "on": "two gear chamber bore walls D40.4 (ports open to cavity)"
+  },
+  "constraint": {
+    "fixed": "6 x M6 cover bolt hole cylindrical faces D6.6"
+  },
+  "studies": [
+    {
+      "mesh_size_mm": 7.0,
+      "nodes": 2877,
+      "elements_tet": 9983,
+      "ndof": 8631,
+      "fixed_dofs": 744,
+      "pressure_facets": 298,
+      "pressure_area_mm2": 5014.31,
+      "fixed_facets": 7887,
+      "fixed_area_mm2": 2910.86,
+      "max_von_mises_MPa": 3.77453,
+      "min_safety_factor": 66.233,
+      "max_displacement_mm": 0.001333,
+      "max_disp_location_mm": [
+        0.0,
+        10.089,
+        25.2
+      ],
+      "max_stress_location_mm": [
+        -1.168,
+        51.887,
+        19.121
+      ],
+      "hotspots": [
+        {
+          "x": -1.17,
+          "y": 51.89,
+          "z": 19.12,
+          "vm_MPa": 3.7745
+        },
+        {
+          "x": -1.17,
+          "y": -51.89,
+          "z": 6.08,
+          "vm_MPa": 3.7056
+        },
+        {
+          "x": -1.73,
+          "y": -51.86,
+          "z": 18.95,
+          "vm_MPa": 3.4741
+        },
+        {
+          "x": -1.73,
+          "y": 51.86,
+          "z": 6.25,
+          "vm_MPa": 3.4646
+        },
+        {
+          "x": -32.52,
+          "y": -15.86,
+          "z": 14.06,
+          "vm_MPa": 3.442
+        }
+      ],
+      "solver": "pyamg SA + CG",
+      "solve_time_s": 1.09,
+      "total_time_s": 5.8,
+      "plot_png": "<REPO_ROOT>\\06_Analysis\\stress_7_0mm.png",
+      "mesh_file_volume_mm3": 273753.8
+    },
+    {
+      "mesh_size_mm": 4.5,
+      "nodes": 5665,
+      "elements_tet": 21728,
+      "ndof": 16995,
+      "fixed_dofs": 1011,
+      "pressure_facets": 682,
+      "pressure_area_mm2": 5003.61,
+      "fixed_facets": 15984,
+      "fixed_area_mm2": 3015.07,
+      "max_von_mises_MPa": 4.11072,
+      "min_safety_factor": 60.817,
+      "max_displacement_mm": 0.001389,
+      "max_disp_location_mm": [
+        0.0,
+        10.089,
+        0.0
+      ],
+      "max_stress_location_mm": [
+        1.294,
+        52.382,
+        5.98
+      ],
+      "hotspots": [
+        {
+          "x": 1.29,
+          "y": 52.38,
+          "z": 5.98,
+          "vm_MPa": 4.1107
+        },
+        {
+          "x": 1.11,
+          "y": -52.09,
+          "z": 5.96,
+          "vm_MPa": 4.097
+        },
+        {
+          "x": 1.29,
+          "y": -52.38,
+          "z": 19.22,
+          "vm_MPa": 4.0647
+        },
+        {
+          "x": 1.11,
+          "y": 52.09,
+          "z": 19.24,
+          "vm_MPa": 3.979
+        },
+        {
+          "x": -34.21,
+          "y": 14.56,
+          "z": 12.94,
+          "vm_MPa": 3.704
+        }
+      ],
+      "solver": "pyamg SA + CG",
+      "solve_time_s": 3.54,
+      "total_time_s": 12.18,
+      "plot_png": "<REPO_ROOT>\\06_Analysis\\stress_4_5mm.png",
+      "mesh_file_volume_mm3": 272279.0
+    },
+    {
+      "mesh_size_mm": 3.2,
+      "nodes": 11491,
+      "elements_tet": 47830,
+      "ndof": 34473,
+      "fixed_dofs": 1380,
+      "pressure_facets": 1332,
+      "pressure_area_mm2": 5000.17,
+      "fixed_facets": 33093,
+      "fixed_area_mm2": 3056.71,
+      "max_von_mises_MPa": 4.64756,
+      "min_safety_factor": 53.792,
+      "max_displacement_mm": 0.001435,
+      "max_disp_location_mm": [
+        0.0,
+        10.089,
+        25.2
+      ],
+      "max_stress_location_mm": [
+        1.677,
+        52.304,
+        18.618
+      ],
+      "hotspots": [
+        {
+          "x": 1.68,
+          "y": 52.3,
+          "z": 18.62,
+          "vm_MPa": 4.6476
+        },
+        {
+          "x": -1.69,
+          "y": 52.41,
+          "z": 6.59,
+          "vm_MPa": 4.5257
+        },
+        {
+          "x": 1.71,
+          "y": 52.37,
+          "z": 6.59,
+          "vm_MPa": 4.5067
+        },
+        {
+          "x": -1.7,
+          "y": -52.42,
+          "z": 6.59,
+          "vm_MPa": 4.488
+        },
+        {
+          "x": 1.68,
+          "y": -52.3,
+          "z": 6.58,
+          "vm_MPa": 4.4568
+        }
+      ],
+      "solver": "pyamg SA + CG",
+      "solve_time_s": 9.81,
+      "total_time_s": 24.86,
+      "plot_png": "<REPO_ROOT>\\06_Analysis\\stress_3_2mm.png",
+      "mesh_file_volume_mm3": 271489.4
+    }
+  ],
+  "comparison": {
+    "von_mises_change_total_pct": 23.13,
+    "von_mises_last_step_pct": 13.06,
+    "displacement_change_total_pct": 7.65,
+    "displacement_last_step_pct": 3.31,
+    "fos_change_last_step_pct": -11.55
+  }
+}
